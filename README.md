@@ -26,7 +26,7 @@ Requirements: Git and JDK 25 or newer.
 ./mvnw test
 ```
 
-Environment variables and profiles are required to run the application. See the [local setup guide](docs/guides/setup.md) before the first run.
+Environment variables and profiles are required to run the application. See the [local setup guide](docs/development/setup.md) before the first run.
 
 ## Documentation
 
@@ -38,8 +38,8 @@ Design:
 Development:
 
 - [TASKS.md](TASKS.md)
-- [Local setup](docs/guides/setup.md)
-- [Configuration](docs/guides/configuration.md)
-- [Testing](docs/guides/testing.md)
-- [Maven commands](docs/guides/maven.md)
-- [Commit guidelines](docs/guides/commits.md)
+- [Local setup](docs/development/setup.md)
+- [Configuration](docs/development/configuration.md)
+- [Testing](docs/development/testing.md)
+- [Maven commands](docs/development/maven.md)
+- [Commit guidelines](docs/development/commits.md)
