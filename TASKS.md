@@ -26,7 +26,7 @@ Milestones:
 
 Defaults for decisions that would otherwise block M1 or M2. Confirm or change each one now, in one pass, and record the answer in the documentation.
 
-- [ ] Build tool and coverage tool: Maven with a multi-module layout (domain as its own module) and JaCoCo for domain-only coverage. Module dependencies enforce the domain boundary.
+- [x] Build tool and coverage tool: Maven with a multi-module layout (domain as its own module) and JaCoCo for domain-only coverage. Module dependencies enforce the domain boundary.
 - [ ] Trailing partial block: ignored. Only full 256-byte blocks are hashed, matched and recorded. The cost is at most 255 bytes of unmatched prefix.
 - [ ] Canonical form: tool definitions, tool choice and response format first, then the messages in order. Each message includes role and content. A content value given as a plain string and as an array of text parts is normalized to the same bytes. Sampling parameters, `stream`, `max_tokens` and `stop` are excluded. This keeps the serialization prefix-stable.
 - [ ] Non-streaming requests: benchmark workloads use streaming only. A non-streaming request is relayed as a single body, and its load transition and index write happen when the backend response arrives. Revisit in M4.
@@ -57,7 +57,7 @@ Exit criteria:
 - [x] Create the package layout: domain, application, adapter in, adapter out.
 - [x] Make the domain module free of Spring, HTTP and llama.cpp dependencies, enforced by build structure or an automated check. Done when adding a framework import to the domain fails the build.
 - [x] Add the dependencies needed now: `java.net.http.HttpClient` (JDK), Micrometer and JUnit 5. Add the others in the milestone that needs them.
-- [ ] Define typed configuration properties for the tunables used in this milestone (routing policy, backend list, timeouts). Validate them at startup and fail fast on invalid values. Extend this in each later milestone.
+- [x] Define typed configuration properties for the tunables used in this milestone (routing policy, backend list, timeouts). Validate them at startup and fail fast on invalid values. Extend this in each later milestone.
 - [ ] Define the ports owned by the application layer: backend client, clock, metrics. Use an injectable clock so TTL and timeouts are testable.
 - [x] Create a parking lot file for ideas that appear during the work.
 - [ ] GitHub Actions workflow running build and unit tests on every push and pull request. Done when a push triggers the workflow and a failing test fails it.
