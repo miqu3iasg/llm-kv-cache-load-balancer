@@ -6,8 +6,8 @@
     <artifactId>llm-kv-cache-load-balancer</artifactId>
     <version>0.0.1-SNAPSHOT</version>
   </parent>
-  <artifactId>domain</artifactId>
-  <name>domain</name>
+  <artifactId>router-domain</artifactId>
+  <name>router-domain</name>
   <packaging>jar</packaging>
   <dependencies>
     <dependency>

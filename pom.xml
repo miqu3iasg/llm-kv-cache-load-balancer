@@ -35,8 +35,8 @@
     <jacoco.version>0.8.14</jacoco.version>
   </properties>
   <modules>
-    <module>domain</module>
-    <module>router</module>
+    <module>router-domain</module>
+    <module>router-application</module>
   </modules>
   <dependencies></dependencies>
   <dependencyManagement>

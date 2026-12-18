@@ -6,12 +6,12 @@
     <artifactId>llm-kv-cache-load-balancer</artifactId>
     <version>0.0.1-SNAPSHOT</version>
   </parent>
-  <artifactId>router</artifactId>
-  <name>router</name>
+  <artifactId>router-application</artifactId>
+  <name>router-application</name>
   <dependencies>
     <dependency>
       <groupId>io.github.miqu3iasg</groupId>
-      <artifactId>domain</artifactId>
+      <artifactId>router-domain</artifactId>
       <version>${project.version}</version>
     </dependency>
     <dependency>
