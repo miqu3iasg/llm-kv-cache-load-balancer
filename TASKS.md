@@ -53,9 +53,9 @@ Exit criteria:
 ### Project setup
 
 - [x] Create the repository with Java 25 and Spring Boot 4 using Spring MVC, with virtual threads enabled for request handling.
-- [ ] Configure the build tool and the coverage tool that can report domain-only coverage, as chosen in Proposed defaults.
-- [ ] Create the package layout: domain, application, adapter in, adapter out.
-- [ ] Make the domain module free of Spring, HTTP and llama.cpp dependencies, enforced by build structure or an automated check. Done when adding a framework import to the domain fails the build.
+- [x] Configure the build tool and the coverage tool that can report domain-only coverage, as chosen in Proposed defaults.
+- [x] Create the package layout: domain, application, adapter in, adapter out.
+- [x] Make the domain module free of Spring, HTTP and llama.cpp dependencies, enforced by build structure or an automated check. Done when adding a framework import to the domain fails the build.
 - [ ] Add the dependencies needed now: `java.net.http.HttpClient` (JDK), Micrometer and JUnit 5. Add the others in the milestone that needs them.
 - [ ] Define typed configuration properties for the tunables used in this milestone (routing policy, backend list, timeouts). Validate them at startup and fail fast on invalid values. Extend this in each later milestone.
 - [ ] Define the ports owned by the application layer: backend client, clock, metrics. Use an injectable clock so TTL and timeouts are testable.
