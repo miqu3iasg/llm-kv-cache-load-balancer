@@ -34,6 +34,9 @@
     <spring-cloud.version>2026.0.0</spring-cloud.version>
     <jacoco.version>0.8.14</jacoco.version>
     <spotless.version>3.4.0</spotless.version>
+    <spotbugs-plugin.version>4.10.3.0</spotbugs-plugin.version>
+    <errorprone.version>2.49.0</errorprone.version>
+    <nullaway.version>0.13.4</nullaway.version>
   </properties>
   <modules>
     <module>router-domain</module>
