@@ -36,11 +36,10 @@ import org.springframework.validation.annotation.Validated;
  * <p><b>Configuration example:</b>
  *
  * <pre>{@code
- * router.policy=ROUND_ROBING
+ * router.policy=round-robin
  *
  * router.backends[0].id=backend-1
  * router.backends[0].url=http://localhost:8081
- *
  * router.backends[1].id=backend-2
  * router.backends[1].url=http://localhost:8082
  *
